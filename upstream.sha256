@@ -1,0 +1,3 @@
+025f8cfe1815c63752ede0a514b9722b9e8077bd44fced77f48cdb487e0576c1  work/recipe/scripts/patch-flashinfer.py
+9c30af890323cb718586167936dcbbac39e8321844e54c31e2ed960861a45f5f  work/recipe/patches/nemochonk-sm121.diff
+4d97c9b940c3d5e8c70f86c48d098f2b05e477b3bcae97d2cda72b0940d06cd2  work/recipe/tuning/fp4-modules.json

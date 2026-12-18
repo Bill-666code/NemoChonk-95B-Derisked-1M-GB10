@@ -1,0 +1,14 @@
+.venv/
+.cache/
+work/
+model/
+inputs/
+__pycache__/
+*.safetensors
+*.gguf
+*.whl
+*.part
+*.log
+*.env
+.env*
+.DS_Store

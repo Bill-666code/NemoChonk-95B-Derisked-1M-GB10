@@ -1,0 +1,2 @@
+{"case": "code", "concurrency": 1, "tokens": 512, "ttft_s": 0.21225662497454323, "elapsed_s": 14.495274852990406, "decode_tok_s": 35.77675193312317}
+{"case": "prose", "concurrency": 1, "tokens": 512, "ttft_s": 0.21085211998433806, "elapsed_s": 14.441317342978436, "decode_tok_s": 35.90887521894279}
